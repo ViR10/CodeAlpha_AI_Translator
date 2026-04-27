@@ -1,0 +1,8 @@
+{
+  "name": "Ai Translator",
+  "description": "A web-based language translation application with text-to-speech and a clean UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
